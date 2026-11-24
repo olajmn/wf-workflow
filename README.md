@@ -1,4 +1,4 @@
-# Stellata Workflow
+# Wf-workflow
 
 A way of working for one developer and one AI assistant (Claude Code), kept in plain Markdown files next to the code. Every session starts from the same rules and documents, every step is planned before it is built, and every step ends with the same review, so the project stays consistent as it grows. Where each part of the project belongs follows one principle, Stellata, that grows with the project.
 
